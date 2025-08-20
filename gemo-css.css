@@ -1,0 +1,57 @@
+ .body{
+        margin: 1px;
+        padding: 2px;
+        background-color: lightcyan;
+     }
+
+header{
+    background-image:  url(world-map.jpg)
+}
+
+
+*{
+    color: burlywood;
+}
+
+
+h1{
+    color: brown;
+   text-align: center;
+   border: 3px solid black;
+   padding:  2px;
+   margin: 4px;
+   
+}
+ P{
+    font-weight: bold;
+ }
+
+ .table{
+    border-collapse: collapse;
+    direction: rtl;
+   
+ }
+    th, td{
+        border: 1px solid brown;
+        padding: 10px;
+         text-align: center;
+
+    }
+     .sub{
+        display: inline-block;
+        width: 32%;
+        background-color: burlywood;
+        text-align: center;
+     }
+     #home{
+        background-color: cornsilk;
+        border-style: double;
+        text-align: center;
+     }
+
+     .button{
+         background-color: cadetblue;
+         color: tomato;
+     }
+
+    
